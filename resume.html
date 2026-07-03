@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Resume Builder</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1 align="center">Resume Builder</h1>
+
+<div class="form-container">
+
+<input type="text" id="name" placeholder="Full Name">
+
+<input type="email" id="email" placeholder="Email">
+
+<input type="text" id="phone" placeholder="Phone">
+
+<input type="text" id="college" placeholder="College">
+
+<input type="text" id="skills" placeholder="Skills">
+
+<textarea id="project" placeholder="Project"></textarea>
+
+<button onclick="generateResume()">Generate Resume</button>
+
+</div>
+
+<div id="resumeOutput"></div>
+
+<script>
+
+function generateResume(){
+
+let output=`
+<div class="box">
+
+<h2>${name.value}</h2>
+
+<p><b>Email :</b> ${email.value}</p>
+
+<p><b>Phone :</b> ${phone.value}</p>
+
+<p><b>College :</b> ${college.value}</p>
+
+<p><b>Skills :</b> ${skills.value}</p>
+
+<p><b>Project :</b> ${project.value}</p>
+
+</div>
+`;
+
+document.getElementById("resumeOutput").innerHTML=output;
+
+}
+
+</script>
+
+</body>
+</html>
